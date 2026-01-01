@@ -1,0 +1,5 @@
+{
+  "name": "Synapse",
+  "description": "A guided learning tool that visualizes knowledge exploration as an interactive tree using Gemini.",
+  "requestFramePermissions": []
+}
